@@ -1,146 +1,53 @@
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Nikhil</h1>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SmoothnOperator/SmoothnOperator/main/assets/sliding-header.svg" alt="Hi, I'm Nikhil Kumar" />
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=smoothnoperator"><img src="https://www.gitskins.com/api/section/stats?username=smoothnoperator&theme=github-dark&mode=dark" alt="smoothnoperator's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=smoothnoperator&theme=nightowl&hide_border=true&cache_seconds=86400" alt="smoothnoperator's GitHub Streak"  />
 </p>
 
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=smoothnoperator&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/SmoothnOperator/SmoothnOperator/main/assets/animated-tagline.svg" alt="Nikhil Kumar Roles" />
+  <img src="https://www.gitskins.com/api/section/stats?username=smoothnoperator&theme=github-dark&mode=dark" alt="Nikhil's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=smoothnoperator&theme=github-dark&mode=dark" alt="smoothnoperator's Activity Graph" />
 </p>
 
-<p align="center">
-  <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Cyberpunk Banner" width="100%" />
-</p>
+## 🛠️ Languages & Tools
 
-<br/>
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
-## 👨‍💻 About Me
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/SmoothnOperator/SmoothnOperator/main/assets/about-me-card.svg" alt="About Nikhil Kumar" width="100%" />
-</p>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/SmoothnOperator/SmoothnOperator/main/assets/about-highlights.svg" alt="Nikhil Kumar Highlights" width="100%" />
-</p>
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-<br/>
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
----
-
-## 🎓 Education
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/SmoothnOperator/SmoothnOperator/main/assets/education-card.svg" alt="Education - Jain University" width="100%" />
-</p>
-
-<br/>
-
----
-
-## 🏆 Featured Projects
-
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🗳️ <a href="https://github.com/SmoothnOperator/decentrivote-app">DecentriVote</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-        <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
-        <img src="https://img.shields.io/badge/Web3-F16822?style=flat-square&logo=web3dotjs&logoColor=white" />
-      </p>
-      <p>Decentralized electronic voting web application designed for transparent, tamper-proof on-chain elections.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🖥️ <a href="https://github.com/SmoothnOperator/OS-Visual-Simulation">OS Visual Simulation</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-      </p>
-      <p>Interactive Operating System simulation platform visualizing CPU scheduling, memory management & DMA modes.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🏥 <a href="https://github.com/SmoothnOperator/CarePulse-Hospital-Appointment-Prototype">CarePulse</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/UI%2FUX-FF61F6?style=flat-square&logo=figma&logoColor=white" />
-      </p>
-      <p>Hospital appointment booking prototype built with modern design thinking principles for seamless patient healthcare access.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🛡️ <a href="https://github.com/SmoothnOperator/simd-defense-system">SIMD Defense System</a></h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Architecture-COA-blue?style=flat-square" />
-        <img src="https://img.shields.io/badge/Simulation-Interactive-purple?style=flat-square" />
-      </p>
-      <p>Interactive SIMD Defense System HUD visualizing vector pipelining, lockstep execution & parallel processing.</p>
-    </td>
-  </tr>
-</table>
-
-<br/>
-
----
-
-## 🛠️ Tech Stack & Skills
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=solidity,js,ts,python,java,cpp,react,nextjs,tailwind,nodejs,express,mongodb,postgres,redis,docker,kubernetes,aws,gcp,git,vscode,postman,vite&perline=11&theme=dark" alt="Skills" />
-  </a>
-</p>
-
-<br/>
-
----
-
-## 📊 GitHub Contributions
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=SmoothnOperator&background=0F172A&border=38BDF8&stroke=38BDF8&ring=C084FC&fire=38BDF8&currStreakNum=38BDF8&sideNums=C084FC&currStreakLabel=F8FAFC&sideLabels=94A3B8&dates=7DD3FC&hide_border=false" alt="GitHub Streak" />
-</p>
-
-<br/>
-
----
-
-## 🎯 Opportunities & Status
-
-<div align="center">
-
-  ![Open to Internships](https://img.shields.io/badge/🚀%20Open%20to-Internships%20%26%20Hackathons-brightgreen?style=for-the-badge)
-  ![B.Tech Blockchain](https://img.shields.io/badge/🎓-B.Tech%20Blockchain%20(Year%202)-blue?style=for-the-badge)
-  ![Location](https://img.shields.io/badge/📍-Bangalore%2C%20India-orange?style=for-the-badge)
-
-  <p><i>Actively building decentralized protocols & modern web applications. Open to junior/intern roles & open-source contributions.</i></p>
-
-</div>
-
-<br/>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/SmoothnOperator/SmoothnOperator/main/assets/cozy-coder.gif" alt="Cozy Coding Station" width="500" />
-</p>
-
-<br/>
-
----
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
 ## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Nikhil" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nikhil-kumar-80724a275" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:nikhilkgg123@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
+<div align="center">
+  <!---->
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SmoothnOperator&label=Profile+Views&color=blueviolet&style=for-the-badge" alt="Profile Views" />
-</p>
+<p align="center"><sub>Nikhil</sub></p>
+
+<p align="center"><sub>Nikhil · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=smoothnoperator">GitSkins</a></sub></p>
